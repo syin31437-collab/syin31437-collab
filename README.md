@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="A painting by Alex Yin: a tall surreal figure with a stained-glass body standing in feathery black-and-white grass under a dark red sky with an orange sun" width="100%" />
+<img src="assets/banner.png" alt="A painting by Alex Yin: a tall surreal figure with a stained-glass body standing in feathery black-and-white grass under a dark red sky with an orange sun" width="100%" />
 
 # Alex Yin &nbsp;·&nbsp; 尹诗霖
 
@@ -70,7 +70,7 @@ Serious systems engineering, unserious titles, and deadpan humour as a load-bear
 
 <div align="center">
 
-<img src="assets/art-blue.svg" alt="A painting by Alex Yin: a symmetric red, white and black ornamental mask-like figure on a bright blue background" width="220" />
+<img src="assets/art-blue.png" alt="A painting by Alex Yin: a symmetric red, white and black ornamental mask-like figure on a bright blue background" width="220" />
 
 <sub>All artwork on this page is mine.</sub>
 
